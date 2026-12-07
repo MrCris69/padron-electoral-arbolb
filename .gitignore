@@ -1,0 +1,11 @@
+*.class
+bin/
+out/
+build/
+.idea/
+.vscode/
+*.iml
+data/*.dat
+build/
+dist/
+nbproject/private/
